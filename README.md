@@ -1,16 +1,15 @@
 <div align="center">
 
   <br />
-  <img src="https://shields.io" alt="PortSentry CLI v1.0.0" />
   <h1>Local Port Auditor & Process Inspector</h1>
   <p><strong>Zero-dependency CLI tool to inspect listening ports, map active PIDs to executables, and free blocked sockets instantly.</strong></p>
 
   <p>
-    <a href="https://github.com">
+    <a href="https://github.com/BillMcneil7/PortSentry/releases/download/v1.0.0/portsentry.ps1">
       <img src="https://shields.io" alt="Download PS1" />
     </a>
     &nbsp;
-    <a href="https://github.com">
+    <a href="https://github.com/BillMcneil7/PortSentry/releases/download/v1.0.0/portsentry.msi">
       <img src="https://shields.io" alt="Download MSI" />
     </a>
   </p>
@@ -56,7 +55,7 @@ PROTO    LOCAL ADDRESS          PORT     PID      PROCESS              EXPOSURE
 ──────────────────────────────────────────────────────────────────────────────────
 TCP      127.0.0.1              3000     14820    node.exe             ● LOCAL
 TCP      0.0.0.0                8080     9412     python.exe           ▲ PUBLIC
-TCP      127.0.0.1              5432     4108     postgres.exe         ● LOCAL
+TCP      127.0.0.1              5432     4108     postgres.msi         ● LOCAL
 TCP      0.0.0.0                445      4        System               ▲ PUBLIC
 ──────────────────────────────────────────────────────────────────────────────────
 SUMMARY: Active Listeners: 4  |  Local Only: 2  |  Public Interfaces: 2
